@@ -1,1 +1,11 @@
 .history/
+# KiCad local/auto-generated
+*.kicad_prl
+*-backups/
+*.bak
+fp-info-cache
+~*.lck
+_autosave-*
+
+# Optional: outputs you regenerate
+*.net
